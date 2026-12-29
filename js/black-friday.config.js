@@ -12,12 +12,12 @@
 //      Set it back to false afterwards, or the card stays visible after Sunday.
 //
 // CHECKOUT:
-//   purchaseUrl is the Stripe payment link opened by the "Buy" button.
+//   purchaseUrl is the Zeffy payment link opened by the "Buy" button.
 window.TNF_BLACK_FRIDAY = {
   showManually: false,
 
   startsAt: "2026-11-27T00:00:00-05:00",
   endsAt: "2026-11-30T00:00:00-05:00",
 
-  purchaseUrl: "https://buy.stripe.com/7sYeVc12g75w2pW0yH83C02"
+  purchaseUrl: "https://www.zeffy.com/en-CA/ticketing/the-north-latin-festival--2027"
 };

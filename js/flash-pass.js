@@ -17,7 +17,7 @@
   const END_AT = Date.parse("2026-08-31T00:00:00-04:00");
 
   const CHECKOUT_URL =
-    "https://buy.stripe.com/6oU7sK12g1Lc8Ok81983C00";
+    "https://www.zeffy.com/en-CA/ticketing/the-north-latin-festival--2027";
 
   const offer = document.querySelector("[data-flash-pass]");
 
@@ -36,7 +36,7 @@
   );
 
   /*
-   * Configure Stripe checkout.
+   * Configure Zeffy checkout.
    */
   if (cta) {
     cta.href = CHECKOUT_URL;

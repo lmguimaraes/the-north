@@ -4,17 +4,19 @@ Mobile-first static landing page for The North Latin Festival.
 
 ## Current structure
 
-- `index.html` - home page markup with the hero, overview, artists preview, Launch Pass cards, and closing/contact sections
-- `artists.html` - artist lineup page with mobile-first expandable artist bios
-- `competition.html` - competition overview, categories, registration details, and links to rules and prizes
-- `prizes.html` - bilingual competition prizes and awards page with international and national partner opportunities, cash prizes, awards, and terms
+- `index.html` - home page markup with the hero, overview, 2026 results, artists teaser, pass cards, venue, hotel, and closing/contact sections
+- `artists.html` - 2027 artists "coming soon" page
+- `competition.html` - competition overview and categories, with 2027 registration and payment marked "coming soon"
+- `schedule.html` - 2027 schedule "coming soon" page
+- `passes.html` - 2027 Full Pass and Dancer Pass
+- `prizes.html` - 2026 edition: bilingual competition prizes and awards page with international and national partner opportunities, cash prizes, awards, and terms
 - `rules.html` - bilingual competition rules launcher for the supplied English and French PDFs
 - `css/styles.css` - mobile-first visual system, responsive layout, hero/closing backdrop treatment, pass-card styling, artist cards, prizes and awards components, contact strip, and language toggle
 - `js/site.config.js` - quick-edit settings for event date, ticket link, email, and social links
 - `js/i18n.js` - English and French copy used by the language switcher, including the artist and prizes pages
 - `js/main.js` - countdown, mobile menu, language switching, artist bio behavior, ticket-link wiring, social-link wiring, and email wiring
 - `assets/` - optimized images for the site
-- `assets/artists/` - optimized WebP artist artwork for Megan Lapointe, Erick Morales, and Brayian & Elana
+- `assets/artists/` - optimized WebP artwork of the 2026 artists (kept, not shown on the site right now)
 
 ## Local preview
 
@@ -71,11 +73,17 @@ Most launch settings are in:
 js/site.config.js
 ```
 
-When tickets go live, set:
+Every buy button uses the Zeffy checkout link, and the hotel button uses the Hyatt group link:
 
 ```js
-ticketLink: "https://your-ticket-platform.com/the-north-latin-festival"
+ticketLink: "https://www.zeffy.com/en-CA/ticketing/the-north-latin-festival--2027"
+
+hotelLinks: {
+  hyattPlace: "https://www.hyatt.com/events/en-US/group-booking/YULZM/36231411/G-ILAT"
+}
 ```
+
+The same links are in the HTML as a fallback, so update both.
 
 The official contact and social links are also in `js/site.config.js`:
 
@@ -108,11 +116,10 @@ The hero and closing artwork are used as full-section backdrops with gradient fa
 
 The pass cards are styled to resemble the provided pass examples: white card, icon at the top, title, divider, and icon-based benefit list. The current pass cards are:
 
-- Launch Pass - Available until May 31
-- Full Pass - Live the full experience
-- Dancer Pass - Be part of the show
+- Full Pass - 190$ + tax
+- Dancer Pass - 160$ + tax
 
-The "More passes coming soon" message appears as a note below the cards.
+Prices are the `passes.full.price` and `passes.dancer.price` keys in `js/i18n.js`.
 
 ## Prizes & awards page
 
@@ -126,17 +133,9 @@ The `prizes.html` page follows the existing site header, hero, card, color, and 
 
 All English and French page copy is stored in `js/i18n.js`. The Prizes & Awards navigation tab appears across the home, artists, competition, and prizes pages.
 
-## Artists page
+## Artists and schedule pages
 
-The home page now has a compact artists preview section that links to `artists.html`.
-
-On mobile, the artist page shows each artist photo, country, and name first. The biography text is collapsed under each card and can be expanded with the bio button. On desktop, bios open automatically so the page reads like a polished lineup page.
-
-Current artists:
-
-- Megan Lapointe - Canada 🇨🇦
-- Erick “El Terrible” Morales - Mexico 🇲🇽
-- Brayian & Elana - Colombia 🇨🇴 & USA 🇺🇸
+Both pages show a "coming soon" card for 2027. The 2026 artist images are still in `assets/artists/` and `assets/judges/`. The 2026 artist cards, bios, and schedule markup are in the git history (commit `c82add5`), and their styles are still in the CSS.
 
 ## Version 11 updates
 

@@ -4606,3 +4606,20 @@
     -webkit-backdrop-filter: none;
   }
 }
+
+/* ==================================================
+   2027 EDITION: PASS PRICES + COMPETITION COMING SOON
+   ================================================== */
+
+.pass-price {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+}
+
+.fee-card--soon,
+.fee-card--soon:hover {
+  transform: none;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.14);
+}
